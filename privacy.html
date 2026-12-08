@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Ours</title>
+  <style>
+    :root { color-scheme: light dark; }
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #141936;
+      background: #FFF8EE;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) body { color: #FFF1E0; background: #0E1240; }
+      :root:not([data-theme="light"]) a { color: #8FA0FF; }
+    }
+    :root[data-theme="dark"] body { color: #FFF1E0; background: #0E1240; }
+    :root[data-theme="dark"] a { color: #8FA0FF; }
+    h1, h2 { line-height: 1.25; }
+    code { font-size: 0.95em; }
+  </style>
+  <script src="theme.js"></script>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective date:</strong> December 8, 2026</p>
+  <p><strong>Ours</strong> helps couples, roommates and families share chores, schedules and expenses, and lets households team up in <em>circles</em> to share costs with each other. We built Ours so that private information stays on your phone unless you choose to share it.</p>
+
+  <h2>1. What stays on your phone</h2>
+  <ul>
+    <li><strong>Personal expenses:</strong> Any expense marked <em>Just mine (private)</em> is stored only on your phone. It is never uploaded to the sync server or shared with anyone in your household or circles.</li>
+    <li><strong>Receipt photos:</strong> When you scan a receipt, text recognition runs entirely on your phone (using Apple's on-device Vision framework on iPhone and on-device ML Kit on Android). You can keep the picture of a receipt on an expense. On a <em>Just mine</em> expense it stays on your phone and is never uploaded. On a shared expense it is stored as described in section 2.</li>
+    <li><strong>Calendar event details:</strong> If you connect your calendars, Ours reads event times on your phone and shares only busy-time windows with your household. Event titles are shared only for calendars you set to share details. Locations and notes never leave your phone. If you turn on adding your shifts to your calendar, Ours writes them into a calendar on your phone. If that calendar syncs with an account such as Google or iCloud, that account receives them.</li>
+    <li><strong>Photos you choose for others:</strong> A photo you give someone else in your household, for your own screen, stays on your phone and is never uploaded.</li>
+    <li><strong>Crash reports:</strong> On iPhone, crash and performance reports from iOS are kept on your device. They are only sent anywhere if you choose <em>Send diagnostics</em> and pick how to send them.</li>
+  </ul>
+
+  <h2>2. What is shared with your household</h2>
+  <p>When sync is on, these records are stored in our database (hosted by Supabase in the United States) and shared only with the people in your household:</p>
+  <ul>
+    <li>Display names, work rhythm patterns and quiet hours</li>
+    <li>A profile photo, if you add one: a small square thumbnail of the photo you pick, shown next to your name. You can remove it at any time in Home settings</li>
+    <li>A home photo, if anyone at home adds one: a small square thumbnail, also shown to the other homes in any circle your home is in. Anyone at home can remove it in Home settings</li>
+    <li>A circle photo, if a home in the circle adds one: a small square thumbnail that every home in the circle sees and can remove in Circle settings</li>
+    <li>Receipt photos you keep on a shared expense (up to six per expense, each shrunk to about 1,600 pixels): stored in a private folder on our server and visible only to the people who can see that expense, which is your household or, for a cost shared in a circle, the households in that circle. They are deleted when the expense or the photo is deleted (within a day or two) or when the household is deleted</li>
+    <li>For a receipt you split by item: the items, their prices and who had each one, shared the same way as the expense</li>
+    <li>The email address or phone number you enter for Interac e-Transfers, if you enter one</li>
+    <li>Shared expenses, splits and settlements</li>
+    <li>Shared chores, recurring bills, repeating expenses and completion history</li>
+    <li>Plans on your household calendar: title, date, time, who's going and any other household invited</li>
+    <li>Your monthly budget, category limits and savings goals, including amounts saved toward them</li>
+    <li>Your expense categories, and who added or last changed an item</li>
+    <li>Calendar busy times (and event titles only for calendars you choose)</li>
+  </ul>
+  <p>Access rules in the database let only signed-in members of your household read or write your household's records.</p>
+  <p>Like any web service, Supabase keeps short-lived technical logs of requests to the server, including IP addresses, to run and secure it. They aren't used for anything else and are deleted automatically within a few days.</p>
+
+  <h2>3. Circles: sharing with other households</h2>
+  <p>A circle is a few households sharing costs, for example a cottage or a family trip. When your household joins a circle, the other households in it can see:</p>
+  <ul>
+    <li>Your household's name in the circle, which is made from your members' display names, and how many people live there</li>
+    <li>Costs added to the circle, which household paid, and each household's share</li>
+    <li>Settlements between households in the circle</li>
+    <li>Plans you make with another household in the circle: the title, date, time and which two households (not who's going)</li>
+    <li>If you turn on <em>Share when we're free</em>, the times in the next two weeks when everyone in your household is free (no shifts, plans or calendar details). Turn it off to remove them</li>
+    <li>The person your household chose to receive circle money, and their e-Transfer email or phone only if your household chooses to share it</li>
+  </ul>
+  <p>Other households never see your household's own expenses, chores, calendar events, work rhythms, budget or anything marked Just mine. Your household's share of a circle cost is copied into your own household's records, where only your household can see it.</p>
+
+  <h2>4. Invites and links you share</h2>
+  <ul>
+    <li><strong>Invite codes and links</strong> let someone join your household, or let another household join a circle. Codes expire after 7 days and can be turned off at any time. Expired codes are deleted 30 days later.</li>
+    <li><strong>Asking to join.</strong> A household's owner can choose to approve each person who joins. If they have, the name you type when you ask is stored with your request, and only the owner sees it. It's deleted once they let you in or you cancel. If they turn you away, the request is kept so the same account can't keep asking, until the household or your account is deleted.</li>
+    <li><strong>Spreadsheet link:</strong> If you create a live link for Google Sheets, anyone who has that link can read your household's shared expenses, settlements, chores and bills, with the names of who's involved (never Just mine expenses). Only a fingerprint of the link is stored on our server. You can turn it off or replace it in <em>Spreadsheet sync</em>.</li>
+  </ul>
+
+  <h2>5. Notifications</h2>
+  <ul>
+    <li><strong>Reminders</strong> for chores and bills are scheduled by your phone itself.</li>
+    <li><strong>Notifications about your household (iPhone and Android):</strong> If you allow notifications and sync is on, your phone gives us a device token, an address Apple or Google uses to reach that phone. We store it with your account on our server. It is deleted when you delete your account, reset the app or leave the household, or when Apple or Google tells us it no longer works.</li>
+    <li><strong>What a notification says:</strong> When someone adds a shared expense or records a payment, their phone asks our server to tell the others in the household. The message includes the household's name, that person's display name, the amount and, for an expense, what it was called. It passes through our server and Apple's push notification service or Google's Firebase Cloud Messaging to reach their phones; we don't save the message. <em>Just mine</em> expenses never send one.</li>
+    <li><strong>Language and quiet times:</strong> With the device token, your phone sends its language and the times in the coming month when you don't want to be disturbed, worked out from your quiet hours and work pattern. We use them to write alerts in your language and to deliver them silently during those times. They are stored and deleted with the token.</li>
+    <li><strong>Turning them off:</strong> You can turn notifications off for Ours in your phone's settings.</li>
+  </ul>
+
+  <h2>6. Feedback</h2>
+  <p>If you send feedback from the app or our website, we store what you write, the name and contact details you choose to include, and the app version, so we can read it and reply. Feedback is not linked to your household's data.</p>
+
+  <h2>7. Error reports</h2>
+  <p>So we can tell when something is broken, the app sends our server a short report when signing in or syncing fails. A report contains only:</p>
+  <ul>
+    <li>Which of these happened: sign-in failed at the Apple or Google step, sign-in failed at our server, sign-in timed out, or sync stopped</li>
+    <li>Whether the app is on iPhone or Android</li>
+    <li>The app's build number</li>
+    <li>If Google's sign-in step failed on Android, a short code for why, such as Google's error number</li>
+  </ul>
+  <p>We store those with the time we received them, and delete them after 30 days. A report has no name, email address, account, household, device identifier or the text of any error message, and is sent without your sign-in, so we can't tell who it came from.</p>
+
+  <h2>8. Accounts, Sign in with Apple &amp; Sign in with Google</h2>
+  <p>You can use Ours on a single phone without an account, or sync across iPhone and Android using an anonymous session, Sign in with Apple (on iPhone), or Sign in with Google (on Android). Anonymous accounts that never join a household are deleted after 30 days. We do not use advertising identifiers or tracking SDKs, we add no analytics of our own, and we never sell your data.</p>
+  <p>On Android, receipts are scanned and read with Google's ML Kit. Your pictures and their text stay on your phone while it reads them, but ML Kit sends Google technical information about the device, the app and how the reader performed, including an identifier for the installation, to diagnose problems and measure use.</p>
+  <p>Also on Android, if notifications are on, Firebase Cloud Messaging gives Google an identifier for the installation and basic app and device information so it can deliver them.</p>
+
+  <h2>9. Keeping, exporting &amp; deleting your data</h2>
+  <ul>
+    <li><strong>Export:</strong> At any time, go to <em>Home settings › Account and privacy › Export my data</em> to export spreadsheets (CSV) of your expenses, settle-ups, and chores and bills, plus a complete JSON archive of your household data.</li>
+    <li><strong>Leave a household or circle:</strong> Your shared history stays for the people still there, shown as a former member, so their balances still add up. If you move out without leaving in the app, someone still in the household can mark you as moved out, which works the same way and stops your account seeing the household's new records.</li>
+    <li><strong>Delete account:</strong> Go to <em>Home settings › Account and privacy › Delete account</em>. This revokes your Sign in with Apple token (if linked), removes your account from the sync server and wipes all local data from your phone. A household with nobody left in it is deleted along with its records.</li>
+    <li><strong>Backups:</strong> Encrypted database backups are kept for up to 30 days, so deleted data may remain in them until they expire.</li>
+  </ul>
+
+  <h2>10. Children</h2>
+  <p>Ours is not directed to children under 13, and we do not knowingly collect information from them.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about privacy? Contact us at <a href="mailto:oursappsupport@gmail.com">oursappsupport@gmail.com</a>.</p>
+</body>
+</html>
